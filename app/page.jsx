@@ -51,6 +51,7 @@ const Home = () => {
         </div>
       </div>
       <Stats />
+      <div className="container mx-auto pb-10 text-center"><a className="underline text-white/70 hover:text-accent" href="https://mustaq-dev.vercel.app/">View alternate one-page portfolio</a></div>
     </section>
   );
 };

@@ -199,10 +199,10 @@ const Resume = () => {
                       <li key={index}>
                         <TooltipProvider delayDuration={100}>
                           <Tooltip>
-                            <TooltipTrigger className="w-full h-[150px] bg-[#232329] rounded-xl flex justify-center items-center group">
+                            <TooltipTrigger aria-label={skill.name} className="w-full h-[150px] bg-[#232329] rounded-xl flex justify-center items-center group">
                               <div className="text-6xl group-hover:text-accent transition-all duration-300">
                                 {skill.icon}
-                                <p className="capitalize text-sm mt-[10px] block xl:hidden">
+                                <p className="capitalize text-sm mt-[10px] block">
                                   {skill.name}
                                 </p>
                               </div>
@@ -226,7 +226,7 @@ const Resume = () => {
                               {/* Container for centering both icon and text */}
                               <div className="flex flex-col justify-center items-center text-6xl group-hover:text-accent transition-all duration-300">
                                 {skill.icon}
-                                <p className="capitalize text-sm mt-[10px] block xl:hidden text-center">
+                                <p className="capitalize text-sm mt-[10px] block text-center">
                                   {skill.name}
                                 </p>
                               </div>
