@@ -1,233 +1,26 @@
-"use client";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa";
 
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-
-import {
-  Select,
-  SelectContent,
-  SelectGroup,
-  SelectItem,
-  SelectLabel,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
-
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
-
-const info = [
-  {
-    icon: <FaPhoneAlt />,
-    title: "Phone",
-    description: "(+91) 9550023019",
-  },
-  {
-    icon: <FaEnvelope />,
-    title: "Email",
-    description: "shaikmustaqahammed786@gmail.com",
-  },
-  {
-    icon: <FaMapMarkerAlt />,
-    title: "Address",
-    description: "Vijayawada, India",
-  },
+const contacts = [
+  { title: "Email", label: "shaikmustaqahammed786@gmail.com", href: "mailto:shaikmustaqahammed786@gmail.com", icon: <FaEnvelope /> },
+  { title: "GitHub", label: "mustaq888", href: "https://github.com/mustaq888", icon: <FaGithub /> },
+  { title: "LinkedIn", label: "mustaq888", href: "https://www.linkedin.com/in/mustaq888/", icon: <FaLinkedinIn /> },
 ];
 
-import { motion } from "framer-motion";
-
-const Contact = () => {
+export default function Contact() {
   return (
-    <motion.section
-      initial={{ opacity: 0 }}
-      animate={{
-        opacity: 1,
-        transition: { delay: 2.4, duration: 0.4, ease: "easeIn" },
-      }}
-      className="py-6"
-    >
-      <div className="container mx-auto">
-        <div className="flex flex-col xl:flex-row gap-[30px]">
-          {/*---form---*/}
-          <div className="xl:w-[54%] order-2 xl:order-none">
-            <form className="flex flex-col gap-6 p-10 bg-[#27272c] rounded-xl">
-              <h3 className="text-4xl text-accent">Let's work together</h3>
-              <p className="text-white/60">
-                I’m excited to hear about your project and discuss how we can
-                collaborate to bring your vision to life. Whether you need a
-                website, UI/UX design, or any digital service, I'm here to help.
-              </p>
-              {/*---input---*/}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <Input type="firstname" placeholder="Firstname" />
-                <Input type="lastname" placeholder="Lastname" />
-                <Input type="email" placeholder="Email" />
-                <Input type="phone" placeholder="Phone" />
-              </div>
-              {/*---select---*/}
-              <Select>
-                <SelectTrigger className="w-full">
-                  <SelectValue placeholder="Select a service" />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectGroup>
-                    <SelectLabel>Select a service</SelectLabel>
-                    <SelectItem value="est">
-                      Web application development
-                    </SelectItem>
-                    <SelectItem value="cst">Backend development</SelectItem>
-                    <SelectItem value="mst">Frontend development</SelectItem>
-                    <SelectItem value="kst">Database management</SelectItem>
-                  </SelectGroup>
-                </SelectContent>
-              </Select>
-              {/*text*/}
-              <Textarea
-                className="h-[200px]"
-                placeholder="Type your message here."
-              />
-              {/*---button---*/}
-              <Button className="max-w-40">Send message</Button>
-            </form>
-          </div>
-
-          {/*---info---*/}
-          <div className="flex-1 flex items-center xl:justify-end order-1 xl:order-none mb-8 xl:mb-8">
-            <ul className="flex flex-col gap-10">
-              {info.map((item, index) => {
-                return (
-                  <li key={index} className="flex items-center gap-6">
-                    <div className="w-[52px] h-[52px] xl:w-[72px] xl:h-[72px] bg-[#27272c] text-accent rounded-md flex items-center justify-center ">
-                      <div className="text-[28px]">{item.icon}</div>
-                    </div>
-                    <div className="flex-1">
-                      <p className="text-white/60">{item.title}</p>
-                      <h3 className="text-xl">{item.description}</h3>
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
+    <section className="min-h-[80vh] py-12">
+      <div className="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="rounded-xl bg-[#27272c] p-8">
+          <p className="uppercase text-accent tracking-widest text-sm">Get in touch</p>
+          <h1 className="text-4xl font-bold mt-4 mb-5">Open to fresher opportunities</h1>
+          <p className="text-white/70 mb-6">I am interested in Java, backend and full stack development roles in Hyderabad, Bengaluru or remote India. Recruiters can contact me by email or LinkedIn.</p>
+          <a className="rounded-full border border-accent text-accent px-5 py-3 inline-flex hover:bg-accent hover:text-primary" href="mailto:shaikmustaqahammed786@gmail.com">Compose email</a>
+          <p className="text-sm text-white/60 mt-4">Opens your email app. This site does not collect or send messages itself.</p>
+        </div>
+        <div className="flex flex-col gap-4">
+          {contacts.map(c => <a key={c.title} href={c.href} className="flex items-center gap-4 p-5 rounded-xl bg-[#232329] hover:border-accent border border-white/10"><span className="text-accent text-2xl">{c.icon}</span><span className="min-w-0"><span className="block text-white/60 text-sm">{c.title}</span><span className="block break-all">{c.label}</span></span></a>)}
         </div>
       </div>
-    </motion.section>
+    </section>
   );
-};
-
-export default Contact;
-
-// "use client";
-
-// import { Button } from "@/components/ui/button";
-// import { Input } from "@/components/ui/input";
-// import { Textarea } from "@/components/ui/textarea";
-
-// import {
-//   Select,
-//   SelectContent,
-//   SelectGroup,
-//   SelectItem,
-//   SelectLabel,
-//   SelectTrigger,
-//   SelectValue,
-// } from "@/components/ui/select";
-
-// import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
-
-// const info = [
-//   {
-//     icon: <FaPhoneAlt />,
-//     title: "Phone",
-//     description: "(+91) 9391531765",
-//   },
-//   {
-//     icon: <FaEnvelope />,
-//     title: "Email",
-//     description: "durgijaveed07@gmail.com",
-//   },
-//   {
-//     icon: <FaMapMarkerAlt />,
-//     title: "Address",
-//     description: "Vijayawada",
-//   },
-// ];
-
-// import { motion } from "framer-motion";
-
-// const Contact = () => {
-//   return (
-//     <motion.section
-//       initial={{ opacity: 0 }}
-//       animate={{
-//         opacity: 1,
-//         transition: { delay: 2.4, duration: 0.4, ease: "easeIn" },
-//       }}
-//       className="py-6"
-//     >
-//       <div className="container mx-auto">
-//         <div className="flex flex-col xl:flex-row gap-[30px]">
-//           {/*---form---*/}
-//           <div className="xl:w-[54%] order-2 xl:order-none">
-//             <form className="flex flex-col gap-6 p-10 bg-[#27272c] rounded-xl">
-//               <h3 className="text-4xl text-accent">Let's work together</h3>
-//               <p className="text-white/60">
-//                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae
-//                 quae commodi, voluptas quaerat.
-//               </p>
-//               {/*---input---*/}
-//               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-//                 <Input type="firstname" placeholder="Firstname" />
-//                 <Input type="lastname" placeholder="Lastname" />
-//                 <Input type="email" placeholder="Email" />
-//                 <Input type="phone" placeholder="Phone" />
-//               </div>
-//               {/*---select---*/}
-//               <Select>
-//                 <SelectTrigger className="w-full">
-//                   <SelectValue placeholder="Select a service" />
-//                 </SelectTrigger>
-//                 <SelectContent>
-//                   <SelectGroup>
-//                     <SelectLabel>Select a service</SelectLabel>
-//                     <SelectItem value="est">Web Development</SelectItem>
-//                     <SelectItem value="cst">UI/UX design</SelectItem>
-//                     <SelectItem value="mst">Logo Design</SelectItem>
-//                   </SelectGroup>
-//                 </SelectContent>
-//               </Select>
-//               {/*text*/}
-//               <Textarea
-//                 className="h-[200px]"
-//                 placeholder="Type your message here."
-//               />
-//               {/*---button---*/}
-//               <Button className="max-w-40">Send message</Button>
-//             </form>
-//           </div>
-
-//           {/*---info---*/}
-//           <div className="flex-1 flex items-center xl:justify-end order-1 xl:order-none mb-8 xl:mb-8">
-//             <ul className="flex flex-col gap-10">
-//               {info.map((item, index) => {
-//                 return (
-//                   <li key={index} className="flex items-center gap-6">
-//                     <div className="w-[52px] h-[52px] xl:w-[72px] xl:h-[72px] bg-[#27272c] text-accent rounded-md flex items-center justify-center ">
-//                       <div className="text-[28px]">{item.icon}</div>
-//                     </div>
-//                     <div className="flex-1">
-//                       <p className="text-white/60">{item.title}</p>
-//                       <h3 className="text-xl">{item.description}</h3>
-//                     </div>
-//                   </li>
-//                 );
-//               })}
-//             </ul>
-//           </div>
-//         </div>
-//       </div>
-//     </motion.section>
-//   );
-// };
-
-// export default Contact;
+}

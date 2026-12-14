@@ -13,27 +13,24 @@ const Home = () => {
         <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
           {/*---text---*/}
           <div className="text-center xl:text-left order-2 xl:order-none ">
-            <span className="text-xl">Software Developer</span>
+            <span className="text-xl">B.Tech CSE Graduate · Aspiring Java Full Stack Developer</span>
             <h1 className="h1">
               Hello I&#39;m <br /> <span className="text-accent">Musthaq</span>
             </h1>
             <p className="max-w-[500px] mb-9 mt-[20px] text-white/80">
-              I&#39;m a passionate software developer specializing in full-stack
-              web development. With experience in MERN, Java, Python, I love building applications that solve real-world
-              problems. I am always learning and ready to tackle new challenges.
+              I&#39;m a 2026 Computer Science and Engineering graduate interested in Java, Spring Boot, REST APIs and responsive web applications. I am open to entry-level software development opportunities.
             </p>
             {/*---btn and socials---*/}
             <div className="flex flex-col xl:flex-row items-center gap-8">
               <a
-                href="https://drive.google.com/file/d/1DahH5HE1xAqOJ9yrGBzH2-fhiQU_KzNS/view?usp=drivesdk"
-                target="_blank"
+                href="/resume"
               >
                 <Button
                   variant="outline"
                   size="lg"
                   className="uppercase flex items-center gap-2"
                 >
-                  <span>Download CV</span>
+                  <span>View résumé</span>
                   <FiDownload className="text-xl" />
                 </Button>
               </a>

@@ -6,7 +6,8 @@ import {
   FaJs,
   FaReact,
   FaNodeJs,
-  FaPython,
+  FaJava,
+  FaDatabase,
 } from "react-icons/fa";
 
 import {
@@ -14,185 +15,69 @@ import {
   SiNextdotjs,
   SiMongodb,
   SiExpress,
+  SiSpringboot,
+  SiMysql,
 } from "react-icons/si";
 
-//about data
+// Profile information aligned with the current résumé.
 const about = {
   title: "About me",
-  description:
-    "Highly motivated and experienced individual with a strong passion for technology, seeking to leverage my skills and expertise to drive innovation and growth.",
+  description: "B.Tech Computer Science and Engineering graduate seeking an entry-level Java full stack or backend development role.",
   info: [
-    {
-      fieldName: "Name",
-      fieldValue: "Shaik Musthaq Ahammed",
-    },
-    {
-      fieldName: "Email",
-      fieldValue: "shaikmustaqahammed@gmail.com",
-    },
-    {
-      fieldName: "DOB",
-      fieldValue: "27 march, 2004",
-    },
-
-    {
-      fieldName: "Phone",
-      fieldValue: "(+91) 9550023019",
-    },
-    {
-      fieldName: "Experience",
-      fieldValue: "Fresher",
-    },
-    {
-      fieldName: "Nationality",
-      fieldValue: "Indian",
-    },
-
-    {
-      fieldName: "Freelance",
-      fieldValue: "Available",
-    },
-    {
-      fieldName: "Languages",
-      fieldValue: "English, Hindi, Telugu",
-    },
+    { fieldName: "Name", fieldValue: "Shaik Musthaq Ahammed" },
+    { fieldName: "Email", fieldValue: "shaikmustaqahammed786@gmail.com" },
+    { fieldName: "Experience", fieldValue: "Fresher with internships" },
+    { fieldName: "Career focus", fieldValue: "Java Full Stack Development" },
+    { fieldName: "Languages", fieldValue: "English, Hindi, Telugu" },
   ],
 };
 
-//experience data
 const experience = {
-  icon: "/assets/resume/badge.svg",
   title: "My experience",
-  description:
-    "I've gained hands-on experience through internships, working on real-world projects and developing my technical skills. These opportunities allowed me to contribute to impactful solutions while learning and growing in tech.",
+  description: "Internship experience in Java full stack development, REST APIs and responsive web interfaces.",
   items: [
-    {
-      company: "ExcelR",
-      position: "Java Full Stack Intern",
-      duration: "June 2024 - August 2024",
-    },
-    {
-      company: "Future Interns",
-      position: "Full Stack Webdevelopment Intern",
-      duration: "July 2025 - August 202",
-    },
+    { company: "Zidio Development", position: "Java Full Stack Intern", duration: "Aug 2025 – Nov 2025" },
+    { company: "Developers Arena", position: "Full-Stack Web Developer Intern", duration: "Sep 2025 – Feb 2026" },
   ],
 };
 
-//education data
 const education = {
-  icon: "/assets/resume/cap.svg",
   title: "My education",
-  description:
-    "Pursuing academic excellence, with a focus on Computer Science, from SSC to Undergraduate level.",
+  description: "Completed B.Tech in Computer Science and Engineering in 2026.",
   items: [
-    {
-      institution: "JNTU kakinada",
-      degree: "Bachelor's in Computer Science",
-      grade: "6.75",
-      duration: "2022 - present",
-    },
-    {
-      institution: "pratibha Jr. college",
-      degree: "Intermediate",
-      grade: "46.1%",
-      duration: "2020 - 2022",
-    },
-    {
-      institution: "Adarsh High School",
-      degree: "SSC",
-      grade: "6.0",
-      duration: "2019 - 2020",
-    },
+    { institution: "Nimra Institute of Engineering & Technology", degree: "B.Tech – Computer Science and Engineering", duration: "2022 – 2026" },
+    { institution: "Pratibha Junior College", degree: "Intermediate", duration: "2020 – 2022" },
+    { institution: "Adarsh Public High School", degree: "Secondary School", duration: "2020" },
   ],
 };
 
-//skills data
 const skills = {
   title: "My skills",
-  description:
-    "Proficient in a range of technologies, including front-end development and back-end development.",
+  description: "Technologies I have studied or used in internships and portfolio projects.",
   skillList: [
-    {
-      icon: <FaHtml5 />,
-      name: "html 5",
-    },
-    {
-      icon: <FaCss3 />,
-      name: "css 3",
-    },
-    {
-      icon: <FaJs />,
-      name: "javascript",
-    },
-    {
-      icon: <FaReact />,
-      name: "react.js",
-    },
-    {
-      icon: <SiNextdotjs />,
-      name: "next.js",
-    },
-    {
-      icon: <SiTailwindcss />,
-      name: "tailwind.css",
-    },
-    {
-      icon: <FaPython />,
-      name: "Python",
-    },
-    {
-      icon: <FaNodeJs />,
-      name: "Node js",
-    },
-    {
-      icon: <SiExpress />,
-      name: "Express js",
-    },
-    {
-      icon: <SiMongodb />,
-      name: "Mongo DB",
-    },
+    { icon: <FaJava />, name: "Java" },
+    { icon: <SiSpringboot />, name: "Spring Boot" },
+    { icon: <FaDatabase />, name: "SQL / DBMS" },
+    { icon: <SiMysql />, name: "MySQL" },
+    { icon: <SiMongodb />, name: "MongoDB" },
+    { icon: <FaReact />, name: "React" },
+    { icon: <FaJs />, name: "JavaScript" },
+    { icon: <FaHtml5 />, name: "HTML" },
+    { icon: <FaCss3 />, name: "CSS" },
+    { icon: <SiNextdotjs />, name: "Next.js" },
+    { icon: <SiTailwindcss />, name: "Tailwind CSS" },
+    { icon: <FaNodeJs />, name: "Node.js" },
+    { icon: <SiExpress />, name: "Express" },
   ],
 };
 
-//certifications data
 const certifications = {
   title: "My certifications",
-  description:
-    "Throughout my learning journey, I’ve earned certifications from top organizations, showcasing my expertise in various fields.",
+  description: "Training and certifications listed on my current résumé.",
   info: [
-    {
-      fieldName: "Full Stack Web Development",
-      fieldValue: "Future Interns",
-      path: "",
-    },
-    {
-      fieldName: "Java Full Stack",
-      fieldValue: "ExcelR",
-      path: "",
-    },
-    {
-      fieldName: "Python programming",
-      fieldValue: "Codsoft",
-      path: "",
-    },
-
-    {
-      fieldName: "Cyber Security Anayst",
-      fieldValue: "TATA",
-      path: "",
-    },
-    {
-      fieldName: "C++ And PHP",
-      fieldValue: "Udemy",
-      path: "",
-    },
-    {
-      fieldName: "AI and ML",
-      fieldValue: "Google For Developers",
-      path: "",
-    },
+    { fieldName: "Java Full Stack", fieldValue: "Zidio Development · Nov 2025" },
+    { fieldName: "Full Stack Web Developer", fieldValue: "Developers Arena · Feb 2026" },
+    { fieldName: "AI / ML", fieldValue: "ExcelR · 2025" },
   ],
 };
 
@@ -285,13 +170,7 @@ const Resume = () => {
                           <h3 className="text-xl max-w-[260px] text-center lg:text-left ">
                             {item.degree}
                           </h3>
-                          <h3 className="text-l max-w-[260px] text-center lg:text-left">
-                            Score:
-                            <span className="text-xl text-accent">
-                              {" "}
-                              {item.grade}
-                            </span>
-                          </h3>
+                          
                           <div className="flex items-center gap-3">
                             {/*---dot---*/}
                             <span className="w-[6px] h-[6px] rounded-full bg-accent "></span>
@@ -408,13 +287,7 @@ const Resume = () => {
                         key={index}
                         className="flex items-center text-left xl:justify-start gap-4 xl:grid xl:gap-0"
                       >
-                        <a
-                          href={item.path}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <span className="text-xl">{item.fieldName}</span>
-                        </a>
+                        <span className="text-xl">{item.fieldName}</span>
 
                         <span className="text-white/60">
                           By {item.fieldValue}

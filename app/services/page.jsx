@@ -8,29 +8,29 @@ const services = [
     num: "01",
     title: "Web Application Development",
     description:
-      "Design and develop responsive, interactive, and scalable web applications using modern technologies such as React, Vue.js, and Angular. Custom solutions tailored to meet specific business needs.",
-    href: "./contact",
+      "Practice developing responsive web applications with React, JavaScript, HTML and CSS through coursework and portfolio projects.",
+    href: "/contact",
   },
   {
     num: "02",
     title: "Backend Development",
     description:
-      "Build robust server-side logic, APIs, and integrations using Node.js, Express, and other frameworks. Ensure secure user authentication, data management, and high-performance systems.",
-    href: "./contact",
+      "Java and Spring Boot REST API development, validation and CRUD workflows, with additional exposure to Node.js and Express.",
+    href: "/contact",
   },
   {
     num: "03",
     title: "Frontend Development",
     description:
-      "Create user-friendly and visually appealing interfaces with modern JavaScript frameworks like React, along with responsive designs using HTML, CSS, and Tailwind. Ensure cross-browser compatibility and smooth user experiences.",
-    href: "./contact",
+      "Build responsive interfaces with React, HTML, CSS and Tailwind CSS.",
+    href: "/contact",
   },
   {
     num: "04",
     title: "Database Management",
     description:
-      "Design and optimize database schemas for efficient data storage and retrieval. Manage both SQL (MySQL, PostgreSQL) and NoSQL (MongoDB) databases, ensuring data integrity and security.",
-    href: "./contact",
+      "Study relational and document data models and practice SQL, MySQL and MongoDB.",
+    href: "/contact",
   },
 ];
 
@@ -61,6 +61,7 @@ const Services = () => {
                   </div>
                   <Link
                     href={service.href}
+                    aria-label={service.title + " contact"}
                     className="w-[70px] h-[70px] rounded-full bg-white group-hover:bg-accent transition-all duration-500 flex justify-center items-center hover:-rotate-45 "
                   >
                     <BsArrowDownRight className="text-primary text-3xl" />

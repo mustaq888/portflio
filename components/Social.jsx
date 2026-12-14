@@ -4,10 +4,10 @@ import { FaGithub, FaLinkedinIn, FaYoutube, FaTwitter } from "react-icons/fa";
 import { SiLeetcode, SiCodechef, SiGeeksforgeeks } from "react-icons/si";
 
 const socials = [
-  { icon: <FaGithub />, path: "https://github.com/mustaq888" },
+  { icon: <FaGithub />, path: "https://github.com/mustaq888", label: "GitHub profile" },
   {
     icon: <FaLinkedinIn />,
-    path: "https://www.linkedin.com/in/shaik-musthaq-ahammed-a696b8301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    path: "https://www.linkedin.com/in/mustaq888/", label: "LinkedIn profile",
   },
   
 ];
@@ -20,6 +20,7 @@ const Social = ({ containerStyles, iconStyles }) => {
           <Link
             key={index}
             href={item.path}
+            aria-label={item.label}
             className={iconStyles}
             target="_blank"
             rel="noopener noreferrer"
